@@ -332,18 +332,6 @@ p{margin:0}
 .hero-art svg{position:absolute;inset:0;width:100%;height:100%}
 .hero-art .sun-disc{opacity:.85}
 :root[data-theme="dark"] .hero-art .sun-disc{opacity:.5}
-.art-caption{
-  position:absolute;left:20px;top:47%;
-  writing-mode:vertical-rl;
-  display:flex;gap:12px;align-items:flex-start;
-  font-family:var(--serif);
-  color:rgba(58,46,24,.62);
-  font-size:11px;letter-spacing:.32em;
-  text-shadow:0 0 5px #FBF1D8, 0 0 12px #FBF1D8, 0 0 20px rgba(251,241,216,.7);
-}
-.art-caption .han{font-size:13px;letter-spacing:.34em;color:rgba(52,42,22,.9)}
-:root[data-theme="dark"] .art-caption{color:rgba(243,237,224,.55);text-shadow:0 0 6px #211E14, 0 0 14px #211E14}
-:root[data-theme="dark"] .art-caption .han{color:rgba(239,193,84,.85)}
 .art-stamp{
   position:absolute;right:20px;bottom:22px;
   font-family:var(--latin);font-size:10px;letter-spacing:.26em;
@@ -826,7 +814,6 @@ html.js .reveal.in{opacity:1;transform:none}
   .hero-actions{gap:10px}
   .btn{padding:12px 20px;font-size:13px}
   .hero-art{aspect-ratio:1/1.16;border-radius:min(160px,34vw) min(160px,34vw) 12px 12px}
-  .art-caption{left:14px;bottom:16px;font-size:10.5px}
   .art-stamp{right:14px;bottom:14px;font-size:9px}
   .grid-core{grid-template-columns:1fr}
   .book{grid-template-columns:112px 1fr;gap:16px;padding:16px}
@@ -1051,7 +1038,6 @@ html.js .reveal.in{opacity:1;transform:none}
           <ellipse cx="300.0" cy="170.0" rx="2.3" ry="3.7" transform="rotate(39 300.0 170.0)"/>
         </g>
       </svg>
-      <div class="art-caption"><span>봄을 부르는 꽃</span></div>
       <div class="art-stamp">Yeongchunhwa<br>Est. 2026</div>
     </div>
   </div>
